@@ -1,0 +1,19 @@
+# Keep the Railway upload small — the Dockerfile builds deps inside the image.
+.git
+**/.env
+**/.env.local
+backend/.venv/
+backend/tests/
+backend/pytest-uploads/
+**/__pycache__/
+**/.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/.npmrc
+storage/
+*.log
+**/*.pyc
+.DS_Store
+Thumbs.db
+agent-transcripts/
+.cursor/

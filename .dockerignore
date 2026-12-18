@@ -1,0 +1,19 @@
+# Secrets never go into the image. The server gets them as variables.
+**/.env
+**/.env.local
+
+# Local-only folders
+backend/.venv
+backend/tests
+backend/pytest-uploads
+**/__pycache__
+**/.pytest_cache
+frontend/node_modules
+frontend/dist
+storage
+
+# Windows-only npm setting; it breaks the build on Linux
+frontend/.npmrc
+
+.git
+*.log

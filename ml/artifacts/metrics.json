@@ -1,0 +1,252 @@
+{
+  "version": "1",
+  "note": "Scored on hand-written sentences that were not in the training list. Whisper is a published checkpoint and is not trained in this project.",
+  "models": {
+    "topic_classifier": {
+      "labels": [
+        "introduction",
+        "theory",
+        "definition",
+        "example",
+        "discussion",
+        "question_and_answer",
+        "conclusion"
+      ],
+      "holdout_size": 28,
+      "train_size": 420,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "per_class": {
+        "introduction": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4
+        },
+        "theory": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4
+        },
+        "definition": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4
+        },
+        "example": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4
+        },
+        "discussion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4
+        },
+        "question_and_answer": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4
+        },
+        "conclusion": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4
+        }
+      },
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "discourse_classifier": {
+      "labels": [
+        "informational",
+        "question",
+        "action_item",
+        "decision",
+        "definition"
+      ],
+      "holdout_size": 20,
+      "train_size": 300,
+      "accuracy": 0.85,
+      "precision": 0.86,
+      "recall": 0.85,
+      "f1": 0.8492063492063492,
+      "per_class": {
+        "informational": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4
+        },
+        "question": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1-score": 0.75,
+          "support": 4
+        },
+        "action_item": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4
+        },
+        "decision": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1-score": 0.888888888888889,
+          "support": 4
+        },
+        "definition": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1-score": 0.75,
+          "support": 4
+        }
+      },
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    "importance_ranker": {
+      "labels": [
+        "0",
+        "1"
+      ],
+      "holdout_size": 20,
+      "train_size": 300,
+      "accuracy": 0.95,
+      "precision": 0.9529411764705882,
+      "recall": 0.95,
+      "f1": 0.9471861471861471,
+      "per_class": {
+        "0": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4
+        },
+        "1": {
+          "precision": 0.9411764705882353,
+          "recall": 1.0,
+          "f1-score": 0.9696969696969697,
+          "support": 16
+        }
+      },
+      "confusion_matrix": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          16
+        ]
+      ]
+    }
+  }
+}
